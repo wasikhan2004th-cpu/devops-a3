@@ -1,0 +1,11 @@
+﻿# 12/16/2026 22:58:48  >  docker stats --no-stream
+CONTAINER ID   NAME                              CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+8275f4b3718c   fa23-bai-026-jenkins-agent        0.61%     135MiB / 1GiB         13.18%    3.31MB / 3.14MB   36.8MB / 254kB    50
+5a4449efbcf8   fa23-bai-026-jenkins-controller   0.75%     830MiB / 2GiB         40.53%    16.6MB / 56.5MB   503MB / 349MB     65
+e386ead4d9b6   folder-rabbitmq-1                 0.48%     98.22MiB / 2.811GiB   3.41%     1.97MB / 2.01MB   77.2MB / 31.7MB   32
+3ccc713798ef   folder-celery-worker-1            0.03%     44.81MiB / 2.811GiB   1.56%     2.01MB / 1.97MB   30MB / 33.5MB     3
+97bcf66e0c9f   folder-backend-1                  0.25%     421.4MiB / 2.811GiB   14.64%    72.1kB / 16.1kB   753MB / 379MB     11
+586a0ce0d337   folder-redis-1                    0.51%     14.48MiB / 2.811GiB   0.50%     2.31kB / 126B     67MB / 381kB      6
+b93b6affb50c   pips_qdrant                       3.44%     37.01MiB / 2.811GiB   1.29%     14.7kB / 19.6kB   228MB / 9.16MB    23
+84bf953cb13a   pips_opa                          0.00%     26.88MiB / 2.811GiB   0.93%     47.7kB / 13.1kB   146MB / 700kB     9
+

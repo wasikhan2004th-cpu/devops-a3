@@ -1,0 +1,28 @@
+﻿# 12/16/2026 22:58:51  >  Get-Content received_reports\latest_report.json
+{
+  "student": "fa23-bai-026",
+  "job_name": "fa23-bai-026-assignment-pipeline",
+  "build_number": "4",
+  "agent": "fa23-bai-026-linux",
+  "git_commit": "795dcadd37318133187fd928272fd5ede569ebb6",
+  "total_tests": 3,
+  "passed": 3,
+  "failed": 0,
+  "status": "SUCCESS",
+  "tests": [
+    {
+      "name": "test_valid_submission_is_saved",
+      "status": "PASSED"
+    },
+    {
+      "name": "test_missing_registration_number_is_rejected",
+      "status": "PASSED"
+    },
+    {
+      "name": "test_invalid_url_is_rejected_and_not_saved",
+      "status": "PASSED"
+    }
+  ],
+  "generated_at": "2026-12-16T17:56:15"
+}
+

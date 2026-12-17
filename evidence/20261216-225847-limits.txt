@@ -1,0 +1,4 @@
+﻿# 12/16/2026 22:58:48  >  docker inspect --format '{{.Name}} CPUs(nano)={{.HostConfig.NanoCpus}} Memory={{.HostConfig.Memory}}' fa23-bai-026-jenkins-controller fa23-bai-026-jenkins-agent
+/fa23-bai-026-jenkins-controller CPUs(nano)=2000000000 Memory=2147483648
+/fa23-bai-026-jenkins-agent CPUs(nano)=1000000000 Memory=1073741824
+
