@@ -3,7 +3,7 @@ from urllib.parse import urlparse
 from flask import Flask, request, jsonify, render_template_string
 
 # Required fields (validation)
-REQUIRED_FIELDS = ["student_name", "reg_no", "assignment_title", "submission_url"]
+REQUIRED_FIELDS = ["student_name", "assignment_title", "submission_url"]
 
 PAGE = """<!doctype html><title>Assignment Submission Portal</title>
 <h1>Assignment Submission Portal</h1>
